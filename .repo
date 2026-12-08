@@ -33,6 +33,6 @@ packages:
 
   Argon Theme:
     url: https://github.com/jerrykuku/luci-theme-argon
-    tag: v3.2.0
-    commit: 1917d2f0c02d084bf1311310d0fe55f1803ae121
+    tag: v3.2.1
+    commit: 2d62d7f50fbb7c2d9bac7c1065fed5b0661e0658
     destination: package/luci-theme-argon
