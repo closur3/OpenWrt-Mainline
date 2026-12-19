@@ -1,8 +1,8 @@
 source:
   OpenWrt:
     url: https://github.com/openwrt/openwrt
-    tag: v25.12.6
-    commit: 64900e756efa667774214f9c6b17c113222e01f7
+    tag: v25.12.7
+    commit: 9b2171e9c4934faed2e074f9075c26686b55b505
 
 packages:
   OpenClash:
